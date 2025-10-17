@@ -1,0 +1,14 @@
+C:\Users\monte\Desktop\PilasColas\Ejercicios\Cola\bin\Debug\net9.0\Cola.exe
+C:\Users\monte\Desktop\PilasColas\Ejercicios\Cola\bin\Debug\net9.0\Cola.deps.json
+C:\Users\monte\Desktop\PilasColas\Ejercicios\Cola\bin\Debug\net9.0\Cola.runtimeconfig.json
+C:\Users\monte\Desktop\PilasColas\Ejercicios\Cola\bin\Debug\net9.0\Cola.dll
+C:\Users\monte\Desktop\PilasColas\Ejercicios\Cola\bin\Debug\net9.0\Cola.pdb
+C:\Users\monte\Desktop\PilasColas\Ejercicios\Cola\obj\Debug\net9.0\Cola.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\monte\Desktop\PilasColas\Ejercicios\Cola\obj\Debug\net9.0\Cola.AssemblyInfoInputs.cache
+C:\Users\monte\Desktop\PilasColas\Ejercicios\Cola\obj\Debug\net9.0\Cola.AssemblyInfo.cs
+C:\Users\monte\Desktop\PilasColas\Ejercicios\Cola\obj\Debug\net9.0\Cola.csproj.CoreCompileInputs.cache
+C:\Users\monte\Desktop\PilasColas\Ejercicios\Cola\obj\Debug\net9.0\Cola.dll
+C:\Users\monte\Desktop\PilasColas\Ejercicios\Cola\obj\Debug\net9.0\refint\Cola.dll
+C:\Users\monte\Desktop\PilasColas\Ejercicios\Cola\obj\Debug\net9.0\Cola.pdb
+C:\Users\monte\Desktop\PilasColas\Ejercicios\Cola\obj\Debug\net9.0\Cola.genruntimeconfig.cache
+C:\Users\monte\Desktop\PilasColas\Ejercicios\Cola\obj\Debug\net9.0\ref\Cola.dll
